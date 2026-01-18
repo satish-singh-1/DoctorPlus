@@ -16,7 +16,7 @@ const CustomHeader = () => {
                <Text className='text-xl text-white' >Hello</Text>
 
                 <TouchableOpacity>
-                    <EvilIcons size={30} name="search" color="#fff" />
+                    <EvilIcons size={50} name="search" color="#fff" />
                 </TouchableOpacity>
             </View>
         </SafeAreaView>
@@ -25,16 +25,16 @@ const CustomHeader = () => {
 
 const styles = StyleSheet.create({
     safeArea: {
-        backgroundColor: "#103540",
+        backgroundColor: "#A7F7FA",
     },
     header: {
-        height: 56,
+        height: 45,
         width: "100%",
-        backgroundColor: "#154354",
+        backgroundColor: "#A7F7FA",
         flexDirection: "row",
         justifyContent: "space-between",
         alignItems: "center",
-        paddingHorizontal: 16,
+        paddingHorizontal: 0,
     },
     title: {
         fontSize: 24,
